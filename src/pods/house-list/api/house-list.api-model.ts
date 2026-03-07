@@ -1,7 +1,16 @@
 export interface House {
   id: string;
   name: string;
-  imageUrl: string;
+  image: string;
   features: string[];
   isBooked: boolean;
+  price: number;
+  reviews: Review[];
+}
+export interface Review {
+  id: string;
+  author: string;
+  date: string;
+  comment: string;
+  rating: number;
 }

@@ -1,6 +1,6 @@
 export interface House {
   id: string;
   name: string;
-  imageUrl: string;
+  image: string;
   isBooked: boolean;
 }

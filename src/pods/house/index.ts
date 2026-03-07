@@ -1,2 +1,3 @@
-export * from './house.api';
-export * from './house.api-model';
+export * from './house.component';
+export * from './house.mappers';
+export * as api from './api';

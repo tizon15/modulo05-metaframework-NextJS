@@ -10,6 +10,6 @@ export const mapHouseListFromApiToVm = (
 const mapHouseFromApiToVm = (house: apiModel.House): viewModel.House => ({
   id: house.id,
   name: house.name,
-  imageUrl: `${ENV.BASE_PICTURES_URL}${house.imageUrl}`,
+  image: `${ENV.BASE_PICTURES_URL}${house.image}`,
   isBooked: house.isBooked,
 });

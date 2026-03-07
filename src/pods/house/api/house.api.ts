@@ -13,6 +13,8 @@ export const getHouse = async (
 };
 
 export const bookHouse = async (house: House): Promise<boolean> => {
+  console.log(house);
+  console.log(url);
   await fetch(`${url}/${house.id}`, {
     method: 'PATCH',
     headers: { 'Content-Type': 'application/json' },

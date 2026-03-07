@@ -3,7 +3,7 @@ import Link from 'next/link';
 import React from 'react';
 import { House } from '../house-list.vm';
 import classes from './house-item.module.css';
-
+import Image from 'next/image';
 interface Props {
   house: House;
 }
@@ -25,7 +25,13 @@ export const HouseItem: React.FC<Props> = (props) => {
         )}
         <span>{house.name}</span>
       </h2>
-      <img className={classes.image} src={house.imageUrl} alt={house.name} />
+      <Image
+        className={classes.image}
+        src={house.image}
+        alt={house.name}
+        height={200}
+        width={350}
+      />
     </Link>
   );
 };
