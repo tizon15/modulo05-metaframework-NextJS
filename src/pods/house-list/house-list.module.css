@@ -19,3 +19,19 @@
     grid-template-columns: repeat(3, 1fr);
   }
 }
+.searchForm {
+  margin-left: auto;
+  justify-self: end;
+}
+
+.searchInput {
+  padding: 0.4rem 0.75rem;
+  border-radius: 4px;
+  border: 1px solid black;
+  min-width: 220px;
+}
+.searchButton {
+  padding: 0.4rem 0.75rem;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}

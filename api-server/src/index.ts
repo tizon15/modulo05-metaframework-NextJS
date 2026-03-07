@@ -16,7 +16,19 @@ app.use(logger());
 app.use('/api/*', cors());
 
 app.get('/api/houses', (context) => {
-  return context.json(db.houses);
+  const url = new URL(context.req.url);
+  const q = url.searchParams.get('q')?.toLowerCase() ?? '';
+
+  const filteredHouses = db.houses.filter((house) => {
+    if (!q) return true;
+
+    const name = house.name?.toLowerCase() ?? '';
+    const address = house.address?.toLowerCase() ?? '';
+
+    return name.includes(q) || address.includes(q);
+  });
+
+  return context.json(filteredHouses);
 });
 
 app.get('/api/houses/:id', (context) => {

@@ -14,3 +14,8 @@ export interface Review {
   comment: string;
   rating: number;
 }
+
+export interface GetHouseListOptions {
+  cache?: RequestCache;
+  search?: string;
+}
