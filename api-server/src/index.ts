@@ -41,7 +41,6 @@ app.patch('/api/houses/:id', async (context) => {
   db.houses = db.houses.map((h) =>
     h.id === id ? { ...h, isBooked: house.isBooked } : h
   );
-  console.log(db.houses);
   return context.body(null, 204);
 });
 serve({ fetch: app.fetch, port: 3001 }, (info) => {
