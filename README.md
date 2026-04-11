@@ -4,11 +4,9 @@ En este laboratorio se tratan los enunciados del laboratorio propuesto en el mó
 
 Este Laboratorio está hecho con el framework principal **NextJS**
 
-Para ello hay que abrir un terminal en una carpeta vacia y hacer **git clone https://github.com/tizon15/lemoncode_master.git**
+Para ello hay que abrir un terminal en una carpeta vacia y hacer **[git clone https://github.com/tizon15/modulo05-metaframework-NextJS.git](https://github.com/tizon15/modulo05-metaframework-NextJS.git)**
 
-<!-- TODO CAMBIAR URL -->
-
-Luego acceder por medio de la terminal a la carpeta que contiene los ejercicios usando el comando `cd .\lemoncode_master\modulo05-metaframework-NextJS\`
+Luego acceder por medio de la terminal a la carpeta que contiene los ejercicios usando el comando `cd .\modulo05-metaframework-NextJS\`
 
 ## Tecnologias
 
